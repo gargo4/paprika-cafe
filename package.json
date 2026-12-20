@@ -1,0 +1,12 @@
+{
+  "name": "paprika-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Меню ресторана «Паприка» с админкой.",
+  "dependencies": {
+    "@vercel/blob": "^1.1.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,148 @@
+{
+ "categories": [
+  {
+   "id": "hot",
+   "name": "Горячее",
+   "icon": ""
+  },
+  {
+   "id": "fast",
+   "name": "Фастфуд",
+   "icon": ""
+  },
+  {
+   "id": "pizza",
+   "name": "Пицца",
+   "icon": ""
+  },
+  {
+   "id": "sides",
+   "name": "Закуски",
+   "icon": ""
+  }
+ ],
+ "products": [
+  {
+   "id": "p1",
+   "cat": "hot",
+   "name": "Шашлык из баранины",
+   "price": 690,
+   "img": "/img/shashlyk.jpg",
+   "badge": "",
+   "weight": "300 г",
+   "desc": "Сочные куски на шампуре, маринад на луке, жарим на углях.",
+   "inStock": true,
+   "from": false
+  },
+  {
+   "id": "p2",
+   "cat": "hot",
+   "name": "Курица на мангале",
+   "price": 520,
+   "img": "/img/kuritsa-mangal.jpg",
+   "badge": "",
+   "weight": "400 г",
+   "desc": "Курица в пряном маринаде с паприкой, прямо с углей.",
+   "inStock": true,
+   "from": false
+  },
+  {
+   "id": "p3",
+   "cat": "hot",
+   "name": "Стейк из говядины",
+   "price": 1490,
+   "img": "/img/steak.jpg",
+   "badge": "",
+   "weight": "350 г",
+   "desc": "Стейк на кости, нарезка, зелень и чесночное масло.",
+   "inStock": true,
+   "from": false
+  },
+  {
+   "id": "p4",
+   "cat": "fast",
+   "name": "Курица в панировке",
+   "price": 450,
+   "img": "/img/kuritsa-panir.jpg",
+   "badge": "",
+   "weight": "500 г",
+   "desc": "Хрустящие голени и крылья в золотистой панировке.",
+   "inStock": true,
+   "from": false
+  },
+  {
+   "id": "p5",
+   "cat": "fast",
+   "name": "Шаурма с курицей",
+   "price": 350,
+   "img": "/img/shaurma.jpg",
+   "badge": "",
+   "weight": "350 г",
+   "desc": "Курица гриль, овощи, соус, поджаренный лаваш.",
+   "inStock": true,
+   "from": false
+  },
+  {
+   "id": "p6",
+   "cat": "fast",
+   "name": "Бургер «Паприка»",
+   "price": 490,
+   "img": "/img/burger.jpg",
+   "badge": "",
+   "weight": "320 г",
+   "desc": "Говяжья котлета, сыр чеддер, овощи, маринованный огурец.",
+   "inStock": true,
+   "from": false
+  },
+  {
+   "id": "p7",
+   "cat": "pizza",
+   "name": "Пицца «Ассорти»",
+   "price": 790,
+   "img": "/img/pizza.jpg",
+   "badge": "",
+   "weight": "30 см",
+   "desc": "Пепперони, говяжий фарш, грибы, перец, моцарелла.",
+   "inStock": true,
+   "from": false
+  },
+  {
+   "id": "p8",
+   "cat": "sides",
+   "name": "Картофель фри с соусами",
+   "price": 290,
+   "img": "/img/fri.jpg",
+   "badge": "",
+   "weight": "250 г",
+   "desc": "Хрустящий фри и пять соусов на выбор.",
+   "inStock": true,
+   "from": false
+  }
+ ],
+ "banners": [
+  {
+   "label": "",
+   "title": "Добро пожаловать в «Паприку»",
+   "text": "Горячее, гриль, пицца и бургеры — в зале, с собой или с доставкой.",
+   "burst": "",
+   "img": "/img/pepper.jpg",
+   "product": "p1"
+  },
+  {
+   "label": "",
+   "title": "Стейк из говядины",
+   "text": "На кости, с зеленью и чесночным маслом.",
+   "burst": "",
+   "img": "/img/steak.jpg",
+   "product": "p3"
+  },
+  {
+   "label": "",
+   "title": "Пицца «Ассорти»",
+   "text": "Большая, на всю компанию.",
+   "burst": "",
+   "img": "/img/pizza.jpg",
+   "product": "p7"
+  }
+ ]
+}
